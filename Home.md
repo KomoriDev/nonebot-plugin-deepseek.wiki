@@ -16,3 +16,8 @@
 - [安装](./安装)
 - [配置](./配置)
 - [接入本地模型](./本地模型)
+
+### 其它
+
+- [赞助](https://afdian.com/@komoridev)
+- [加入交流群](https://qm.qq.com/q/Vuipof2zug)
