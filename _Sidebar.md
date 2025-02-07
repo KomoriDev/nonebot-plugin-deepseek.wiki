@@ -1,0 +1,2 @@
+- [用户手册](https://github.com/KomoriDev/nonebot-plugin-deepseek/wiki#%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
+- [开发文档](https://github.com/KomoriDev/nonebot-plugin-deepseek/wiki#%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
