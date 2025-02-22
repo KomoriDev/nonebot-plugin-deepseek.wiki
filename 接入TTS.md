@@ -41,7 +41,7 @@ AI Hobbyist 官方提供了在线推理接口
 
 ```bash
     deepseek_tts__base_url = ""
-    deepseek_tts__enable_tts_models = True
+    deepseek_tts__enable_tts_models = true
 ```
 
 以上是启用 TTS 功能所需的最小配置
