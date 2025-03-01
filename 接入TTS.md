@@ -19,6 +19,10 @@ AI Hobbyist 官方提供了在线推理接口
 
 ~~文档落笔时恰逢在线推理迁移服务器~~ 
 
+接口来啦：`https://kfj1168euxyju-7860.nm2.spacehpc.com:6443`
+
+请注意文档的时效性，接口失效请依下方访问获取：
+
 如有需要请访问[AI Hobbyist 站点导航](https://ai-lab.top/nav/)获取最新的在线推理接口
 
 
