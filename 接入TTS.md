@@ -36,14 +36,14 @@ AI Hobbyist 官方提供了在线推理接口
 |           配置项             |必填|                            默认值                            |                  说明                  |
 |:---------------------------: |:--:|                 :---------------------------:                |             :-----------:             |
 |      deepseek_tts__base_url       | 否 |                              无                              |               TTS API Url                |
-|   deepseek_tts__enable_tts_models    | 否 | False |启用的 TTS 模型 [配置说明](https://github.com/KomoriDev/nonebot-plugin-deepseek/wiki/%E6%8E%A5%E5%85%A5TTS#%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0)|
+|   deepseek_tts__enable_models    | 否 | False |启用的 TTS 模型 [配置说明](https://github.com/KomoriDev/nonebot-plugin-deepseek/wiki/%E6%8E%A5%E5%85%A5TTS#%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0)|
 |       deepseek_tts__audio_dl_url       | 否 |                              无                              |                接口返回的音频下载链接                |
 |       deepseek_tts__access_token       | 否 |                             无                            |            推理所需的校验token，根据接口实际需要情况填写            |
 
 
 ```bash
     deepseek_tts__base_url = ""
-    deepseek_tts__enable_tts_models = true
+    deepseek_tts__enable_models = true
 ```
 
 以上是启用 TTS 功能所需的最小配置
@@ -60,15 +60,15 @@ AI Hobbyist 官方提供了在线推理接口
 
 ### 自定义模型参数
 
-如果需要自定义一些模型参数，比如语速，情绪等等，需要修改 `deepseek_tts__enable_tts_models`
+如果需要自定义一些模型参数，比如语速，情绪等等，需要修改 `deepseek_tts__enable_models`
 
-此时 `deepseek_tts__enable_tts_models` 为 [CustomTTS](https://github.com/KomoriDev/nonebot-plugin-deepseek/blob/c6ce9997eab7eaaf43e65bc3248c13e70ee54bd5/nonebot_plugin_deepseek/config.py#L168) 结构的字典
+此时 `deepseek_tts__enable_models` 为 [CustomTTS](https://github.com/KomoriDev/nonebot-plugin-deepseek/blob/c6ce9997eab7eaaf43e65bc3248c13e70ee54bd5/nonebot_plugin_deepseek/config.py#L168) 结构的字典
 
 配置示例：
 
 ```diff
 deepseek_tts__base_url = "http://127.0.0.1:9000"
-deepseek_tts__enable_tts_models ='
+deepseek_tts__enable_models ='
 [
   {
     "name": "自定义预设名称",
