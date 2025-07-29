@@ -67,6 +67,8 @@ AI Hobbyist 官方提供了在线推理接口
 
 配置示例：
 
+- `env版本`
+
 ```diff
 deepseek_tts__base_url = "http://127.0.0.1:9000"
 deepseek_tts__enable_models ='
@@ -87,6 +89,28 @@ deepseek_tts__enable_models ='
 ]
 '
 ```
+
+- `yaml版本`
+
+```yaml
+
+deepseek_tts:
+
+  enable_models:     
+    - name: "心海"
+      model_name: "原神-中文-珊瑚宫心海_ZH"
+      emotion: "默认"
+      speed_facter: 0.95
+    - name: "日语凯尔希"
+      model_name: "明日方舟-日语-凯尔希"
+      prompt_text_lang: "日语"
+      emotion: "默认"
+      speed_facter: 0.9
+
+  base_url: "https://gsv2p.acgnai.top"
+  access_token: "xxxxxxxxxx"
+```
+
 
 #### 参数详解
 
