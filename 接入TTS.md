@@ -69,47 +69,47 @@ AI Hobbyist 官方提供了在线推理接口
 
 - `env版本`
 
-```diff
-deepseek_tts__base_url = "http://127.0.0.1:9000"
-deepseek_tts__enable_models ='
-[
-  {
-    "name": "自定义预设名称",
-    "model_name": "明日方舟-中文-刻俄柏",    <-- 此处对于接口所有的模型名
-+   "emotion": "默认",   <-- 参考情感，此处向下为可选参数
-+   "temperature": 0.95,   <-- 语温
-+   "speed_facter": 0.85   <-- 语速
-  },
-  {
-    "name": "谜语牢猫",
-    "model_name": "明日方舟-日语-凯尔希",
-    "emotion": "默认",
-    "speed_facter": 0.95
-  }
-]
-'
-```
+  ```diff
+  deepseek_tts__base_url = "http://127.0.0.1:9000"
+  deepseek_tts__enable_models ='
+  [
+    {
+      "name": "自定义预设名称",
+      "model_name": "明日方舟-中文-刻俄柏",    <-- 此处对于接口所有的模型名
+  +   "emotion": "默认",   <-- 参考情感，此处向下为可选参数
+  +   "temperature": 0.95,   <-- 语温
+  +   "speed_facter": 0.85   <-- 语速
+    },
+    {
+      "name": "谜语牢猫",
+      "model_name": "明日方舟-日语-凯尔希",
+      "emotion": "默认",
+      "speed_facter": 0.95
+    }
+  ]
+  '
+  ```
 
 - `yaml版本`
 
-```yaml
+  ```yaml
+  
+  deepseek_tts:
+  
+    enable_models:     
+      - name: "心海"
+        model_name: "原神-中文-珊瑚宫心海_ZH"
+        emotion: "默认"
+        speed_facter: 0.95
+      - name: "日语凯尔希"
+        model_name: "明日方舟-日语-凯尔希"
+        prompt_text_lang: "日语"
+        emotion: "默认"
+        speed_facter: 0.9
 
-deepseek_tts:
-
-  enable_models:     
-    - name: "心海"
-      model_name: "原神-中文-珊瑚宫心海_ZH"
-      emotion: "默认"
-      speed_facter: 0.95
-    - name: "日语凯尔希"
-      model_name: "明日方舟-日语-凯尔希"
-      prompt_text_lang: "日语"
-      emotion: "默认"
-      speed_facter: 0.9
-
-  base_url: "https://gsv2p.acgnai.top"
-  access_token: "xxxxxxxxxx"
-```
+    base_url: "https://gsv2p.acgnai.top"
+    access_token: "xxxxxxxxxx"
+  ```
 
 
 #### 参数详解
