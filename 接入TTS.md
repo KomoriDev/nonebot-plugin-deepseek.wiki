@@ -21,7 +21,7 @@ AI Hobbyist 官方提供了在线推理接口
 
 请注意文档的时效性，请于下方访问获取：
 
-如有需要请访问[AI Hobbyist 站点导航](https://ai-lab.top/nav/)获取最新的在线推理接口
+如有需要请访问 [AI Hobbyist 站点导航](https://ai-lab.top/nav/) 获取最新的在线推理接口
 
 
 ## 修改插件配置
